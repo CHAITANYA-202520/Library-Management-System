@@ -28,8 +28,8 @@ def valid_user(user_name:int, password:int):
     lg.debug("User in login page")
     if user_id in user_table:
         if user_table[user_name]==password:
-            lg.info("User successfully logined")
-            print("User successfully logined")
+            lg.info("User successfully logged in")
+            print("User successfully logged in")
             return True
         else:
             lg.warning("Please check yout login credentials")
