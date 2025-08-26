@@ -1,0 +1,900 @@
+[2025-08-22 17:03:23,453-INFO]-Welcome to the Library Management System
+[2025-08-22 17:03:35,623-DEBUG]-User in login page
+[2025-08-22 17:03:35,624-INFO]-User successfully logined
+[2025-08-22 17:04:09,020-INFO]-Welcome to the Library Management System
+[2025-08-22 17:04:12,234-DEBUG]-User in login page
+[2025-08-22 17:04:12,234-INFO]-User successfully logined
+[2025-08-22 17:04:13,630-DEBUG]-User in login page
+[2025-08-22 17:04:13,630-INFO]-User successfully logined
+[2025-08-22 17:06:34,358-DEBUG]-User in login page
+[2025-08-22 17:06:34,359-INFO]-User successfully logined
+[2025-08-22 17:06:41,527-DEBUG]-User in login page
+[2025-08-22 17:06:41,528-INFO]-User successfully logined
+[2025-08-22 18:20:14,165-INFO]-Welcome to the Library Management System
+[2025-08-22 18:20:17,111-DEBUG]-User in login page
+[2025-08-22 18:20:17,111-INFO]-User successfully logined
+[2025-08-22 18:22:45,975-INFO]-Welcome to the Library Management System
+[2025-08-22 18:22:48,787-DEBUG]-User in login page
+[2025-08-22 18:22:48,787-INFO]-User successfully logined
+[2025-08-22 18:22:50,033-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 18:22:50,034-DEBUG]-User in viewBook page
+[2025-08-22 18:38:44,634-INFO]-Welcome to the Library Management System
+[2025-08-22 18:38:47,286-DEBUG]-User in login page
+[2025-08-22 18:38:47,287-INFO]-User successfully logined
+[2025-08-22 18:38:48,564-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 18:40:03,465-INFO]-Welcome to the Library Management System
+[2025-08-22 18:40:06,165-DEBUG]-User in login page
+[2025-08-22 18:40:06,165-INFO]-User successfully logined
+[2025-08-22 18:40:07,303-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 18:40:07,303-DEBUG]-User in viewBook page
+[2025-08-22 18:40:07,303-WARNING]-Invalid username
+[2025-08-22 18:40:07,303-DEBUG]-User in login page
+[2025-08-22 18:40:07,303-INFO]-User successfully logined
+[2025-08-22 18:41:36,925-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 18:41:36,925-INFO]-User in exit page
+[2025-08-22 18:41:44,999-INFO]-Welcome to the Library Management System
+[2025-08-22 18:41:48,366-DEBUG]-User in login page
+[2025-08-22 18:41:48,367-INFO]-User successfully logined
+[2025-08-22 18:41:50,494-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 18:41:50,494-DEBUG]-User in viewBook page
+[2025-08-22 19:02:10,432-INFO]-Welcome to the Library Management System
+[2025-08-22 19:02:14,135-DEBUG]-User in login page
+[2025-08-22 19:02:14,135-INFO]-User successfully logined
+[2025-08-22 19:02:15,586-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:02:15,587-DEBUG]-User in viewBook page
+[2025-08-22 19:02:15,587-INFO]-These Books are available in Library 
+{101: {'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, 102: {'title': 'Data Science 101', 'author': 'Jane Smith', 'copies': 3}, 103: {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}}
+[2025-08-22 19:02:15,587-DEBUG]-User in login page
+[2025-08-22 19:02:15,588-INFO]-User successfully logined
+[2025-08-22 19:07:12,318-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:07:12,318-DEBUG]-User in login page
+[2025-08-22 19:07:12,319-INFO]-User successfully logined
+[2025-08-22 19:07:16,995-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:07:16,996-INFO]-User in exit page
+[2025-08-22 19:07:20,193-INFO]-Welcome to the Library Management System
+[2025-08-22 19:07:24,926-DEBUG]-User in login page
+[2025-08-22 19:07:24,927-INFO]-User successfully logined
+[2025-08-22 19:07:26,562-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:07:26,562-DEBUG]-User in viewBook page
+[2025-08-22 19:07:56,884-INFO]-Welcome to the Library Management System
+[2025-08-22 19:08:00,546-DEBUG]-User in login page
+[2025-08-22 19:08:00,546-INFO]-User successfully logined
+[2025-08-22 19:08:02,547-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:08:02,547-DEBUG]-User in viewBook page
+[2025-08-22 19:08:02,547-INFO]-These Books are available in Library 
+dict_values([{'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, {'title': 'Data Science 101', 'author': 'Jane Smith', 'copies': 3}, {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}])
+[2025-08-22 19:08:02,548-DEBUG]-User in login page
+[2025-08-22 19:08:02,548-INFO]-User successfully logined
+[2025-08-22 19:14:16,522-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:14:16,523-DEBUG]-User in login page
+[2025-08-22 19:14:16,523-INFO]-User successfully logined
+[2025-08-22 19:14:18,431-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:14:18,432-INFO]-User in exit page
+[2025-08-22 19:14:21,516-INFO]-Welcome to the Library Management System
+[2025-08-22 19:14:24,458-DEBUG]-User in login page
+[2025-08-22 19:14:24,459-INFO]-User successfully logined
+[2025-08-22 19:14:29,689-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:14:29,689-DEBUG]-User in viewBook page
+[2025-08-22 19:14:56,938-INFO]-Welcome to the Library Management System
+[2025-08-22 19:15:00,909-DEBUG]-User in login page
+[2025-08-22 19:15:00,910-INFO]-User successfully logined
+[2025-08-22 19:15:02,261-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:15:02,261-DEBUG]-User in viewBook page
+[2025-08-22 19:15:02,261-INFO]-These Books are available in Library 
+{101: {'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, 102: {'title': 'Data Science 101', 'author': 'Jane Smith', 'copies': 3}, 103: {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}}
+[2025-08-22 19:15:02,262-DEBUG]-User in login page
+[2025-08-22 19:15:02,262-INFO]-User successfully logined
+[2025-08-22 19:15:31,155-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:15:31,155-INFO]-User in exit page
+[2025-08-22 19:15:33,656-INFO]-Welcome to the Library Management System
+[2025-08-22 19:15:37,760-DEBUG]-User in login page
+[2025-08-22 19:15:37,760-INFO]-User successfully logined
+[2025-08-22 19:15:38,963-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:15:38,963-DEBUG]-User in viewBook page
+[2025-08-22 19:15:38,964-INFO]-These Books are available in Library {101: {'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, 102: {'title': 'Data Science 101', 'author': 'Jane Smith', 'copies': 3}, 103: {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}}
+[2025-08-22 19:15:38,964-DEBUG]-User in login page
+[2025-08-22 19:15:38,964-INFO]-User successfully logined
+[2025-08-22 19:16:14,057-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:16:14,058-INFO]-User in exit page
+[2025-08-22 19:16:45,678-INFO]-Welcome to the Library Management System
+[2025-08-22 19:16:48,488-DEBUG]-User in login page
+[2025-08-22 19:16:48,488-INFO]-User successfully logined
+[2025-08-22 19:16:49,506-INFO]-Please select operation {operation[choice-1]}
+[2025-08-22 19:16:49,506-DEBUG]-User in viewBook page
+[2025-08-22 19:16:49,506-WARNING]-Books are not available in library
+[2025-08-22 19:16:49,506-DEBUG]-User in login page
+[2025-08-22 19:16:49,506-INFO]-User successfully logined
+[2025-08-23 09:46:53,675-INFO]-Welcome to the Library Management System
+[2025-08-23 09:46:56,318-DEBUG]-User in login page
+[2025-08-23 09:46:56,318-INFO]-User successfully logined
+[2025-08-23 09:46:58,296-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:46:58,296-DEBUG]-User in viewBook page
+[2025-08-23 09:46:58,296-INFO]-Users view  books are available in Library 
+[2025-08-23 09:46:58,297-DEBUG]-User in login page
+[2025-08-23 09:46:58,297-INFO]-User successfully logined
+[2025-08-23 09:47:21,718-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:47:21,718-INFO]-User in exit page
+[2025-08-23 09:47:26,941-INFO]-Welcome to the Library Management System
+[2025-08-23 09:47:32,216-DEBUG]-User in login page
+[2025-08-23 09:47:32,217-INFO]-User successfully logined
+[2025-08-23 09:47:34,729-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:47:34,729-DEBUG]-User in viewBook page
+[2025-08-23 09:47:34,729-INFO]-Users view  books are available in Library 
+[2025-08-23 09:47:34,730-DEBUG]-User in login page
+[2025-08-23 09:47:34,730-INFO]-User successfully logined
+[2025-08-23 09:48:08,708-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:48:08,708-DEBUG]-User in viewBook page
+[2025-08-23 09:48:08,708-INFO]-Users view  books are available in Library 
+[2025-08-23 09:48:08,709-DEBUG]-User in login page
+[2025-08-23 09:48:08,709-INFO]-User successfully logined
+[2025-08-23 09:49:50,108-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:49:50,108-INFO]-User in exit page
+[2025-08-23 09:49:51,763-INFO]-Welcome to the Library Management System
+[2025-08-23 09:49:54,289-DEBUG]-User in login page
+[2025-08-23 09:49:54,290-INFO]-User successfully logined
+[2025-08-23 09:49:58,514-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:49:58,515-DEBUG]-User in viewBook page
+[2025-08-23 09:49:58,515-INFO]-Users view  books are available in Library 
+[2025-08-23 09:49:58,516-DEBUG]-User in login page
+[2025-08-23 09:49:58,516-INFO]-User successfully logined
+[2025-08-23 09:52:48,344-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:52:48,344-INFO]-User in exit page
+[2025-08-23 09:52:51,970-INFO]-Welcome to the Library Management System
+[2025-08-23 09:52:55,027-DEBUG]-User in login page
+[2025-08-23 09:52:55,028-INFO]-User successfully logined
+[2025-08-23 09:52:58,598-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:52:58,598-DEBUG]-User in viewBook page
+[2025-08-23 09:52:58,598-INFO]-Users view  books are available in Library 
+[2025-08-23 09:52:58,599-DEBUG]-User in login page
+[2025-08-23 09:52:58,599-INFO]-User successfully logined
+[2025-08-23 09:53:34,358-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:53:34,358-DEBUG]-User in viewBook page
+[2025-08-23 09:53:34,359-INFO]-Users view  books are available in Library 
+[2025-08-23 09:53:34,360-DEBUG]-User in login page
+[2025-08-23 09:53:34,360-INFO]-User successfully logined
+[2025-08-23 09:53:43,113-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:53:43,113-INFO]-User in exit page
+[2025-08-23 09:53:44,600-INFO]-Welcome to the Library Management System
+[2025-08-23 09:53:49,541-DEBUG]-User in login page
+[2025-08-23 09:53:49,541-WARNING]-Please check yout login credentials
+[2025-08-23 09:55:29,211-INFO]-Welcome to the Library Management System
+[2025-08-23 09:55:32,618-DEBUG]-User in login page
+[2025-08-23 09:55:32,618-INFO]-User successfully logined
+[2025-08-23 09:55:33,912-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:55:33,913-DEBUG]-User in viewBook page
+[2025-08-23 09:55:33,913-INFO]-Users view  books are available in Library 
+[2025-08-23 09:55:33,914-DEBUG]-User in login page
+[2025-08-23 09:55:33,914-INFO]-User successfully logined
+[2025-08-23 09:56:13,139-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:56:13,139-INFO]-User in exit page
+[2025-08-23 09:56:15,777-INFO]-Welcome to the Library Management System
+[2025-08-23 09:56:22,583-DEBUG]-User in login page
+[2025-08-23 09:56:22,584-INFO]-User successfully logined
+[2025-08-23 09:56:23,838-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 09:56:23,838-DEBUG]-User in viewBook page
+[2025-08-23 09:56:23,838-INFO]-Users view  books are available in Library 
+[2025-08-23 09:56:23,839-DEBUG]-User in login page
+[2025-08-23 09:56:23,839-INFO]-User successfully logined
+[2025-08-23 10:29:59,848-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:29:59,849-INFO]-User in exit page
+[2025-08-23 10:30:02,150-INFO]-Welcome to the Library Management System
+[2025-08-23 10:30:12,613-DEBUG]-User in login page
+[2025-08-23 10:30:12,614-INFO]-User successfully logined
+[2025-08-23 10:30:19,622-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:30:19,623-DEBUG]-User in viewBook page
+[2025-08-23 10:30:19,623-INFO]-Users view  books are available in Library 
+[2025-08-23 10:30:19,623-DEBUG]-User in login page
+[2025-08-23 10:30:19,624-INFO]-User successfully logined
+[2025-08-23 10:30:23,937-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:30:23,937-DEBUG]-User in Barrow Book page
+[2025-08-23 10:40:10,796-INFO]-Welcome to the Library Management System
+[2025-08-23 10:40:14,624-DEBUG]-User in login page
+[2025-08-23 10:40:14,624-INFO]-User successfully logined
+[2025-08-23 10:40:16,184-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:40:16,184-DEBUG]-User in viewBook page
+[2025-08-23 10:40:16,184-INFO]-Users view  books are available in Library 
+[2025-08-23 10:40:16,185-DEBUG]-User in login page
+[2025-08-23 10:40:16,185-INFO]-User successfully logined
+[2025-08-23 10:40:22,918-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:40:22,918-DEBUG]-User in Barrow Book page
+[2025-08-23 10:46:49,036-INFO]-Welcome to the Library Management System
+[2025-08-23 10:46:53,167-DEBUG]-User in login page
+[2025-08-23 10:46:53,167-INFO]-User successfully logined
+[2025-08-23 10:46:57,203-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:46:57,203-DEBUG]-User in Barrow Book page
+[2025-08-23 10:47:43,646-INFO]-Welcome to the Library Management System
+[2025-08-23 10:47:46,802-DEBUG]-User in login page
+[2025-08-23 10:47:46,803-INFO]-User successfully logined
+[2025-08-23 10:47:48,469-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:47:48,469-DEBUG]-User in Barrow Book page
+[2025-08-23 10:47:55,400-WARNING]-The book is not abvailable
+[2025-08-23 10:47:55,401-WARNING]-The book is not abvailable
+[2025-08-23 10:47:55,401-WARNING]-The book is not abvailable
+[2025-08-23 10:47:55,401-DEBUG]-User in login page
+[2025-08-23 10:47:55,401-INFO]-User successfully logined
+[2025-08-23 10:52:08,147-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:52:08,148-INFO]-User in exit page
+[2025-08-23 10:52:11,246-INFO]-Welcome to the Library Management System
+[2025-08-23 10:52:14,699-DEBUG]-User in login page
+[2025-08-23 10:52:14,699-INFO]-User successfully logined
+[2025-08-23 10:52:24,572-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:52:24,573-DEBUG]-User in Barrow Book page
+[2025-08-23 10:52:52,921-WARNING]-The book is not available
+[2025-08-23 10:52:52,921-DEBUG]-User in login page
+[2025-08-23 10:52:52,922-INFO]-User successfully logined
+[2025-08-23 10:56:23,040-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:56:23,040-INFO]-User in exit page
+[2025-08-23 10:56:24,895-INFO]-Welcome to the Library Management System
+[2025-08-23 10:56:27,626-DEBUG]-User in login page
+[2025-08-23 10:56:27,626-INFO]-User successfully logined
+[2025-08-23 10:56:30,332-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:56:30,332-DEBUG]-User in Barrow Book page
+[2025-08-23 10:59:04,394-INFO]-Welcome to the Library Management System
+[2025-08-23 10:59:13,127-DEBUG]-User in login page
+[2025-08-23 10:59:13,127-INFO]-User successfully logined
+[2025-08-23 10:59:14,997-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 10:59:14,998-DEBUG]-User in Barrow Book page
+[2025-08-23 11:03:38,757-INFO]-Welcome to the Library Management System
+[2025-08-23 11:03:41,708-DEBUG]-User in login page
+[2025-08-23 11:03:41,708-INFO]-User successfully logined
+[2025-08-23 11:03:44,079-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 11:03:44,080-DEBUG]-User in viewBook page
+[2025-08-23 11:03:44,080-INFO]-Users view  books are available in Library 
+[2025-08-23 11:03:44,081-DEBUG]-User in login page
+[2025-08-23 11:03:44,081-INFO]-User successfully logined
+[2025-08-23 11:03:49,246-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 11:03:49,247-DEBUG]-User in Barrow Book page
+[2025-08-23 11:03:56,159-WARNING]-The book is not available
+[2025-08-23 11:03:56,160-WARNING]-The book is not available
+[2025-08-23 11:03:56,160-WARNING]-The book is not available
+[2025-08-23 11:03:56,161-DEBUG]-User in login page
+[2025-08-23 11:03:56,161-INFO]-User successfully logined
+[2025-08-23 11:06:52,679-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 11:06:52,679-INFO]-User in exit page
+[2025-08-23 11:06:54,805-INFO]-Welcome to the Library Management System
+[2025-08-23 11:06:57,413-DEBUG]-User in login page
+[2025-08-23 11:06:57,413-INFO]-User successfully logined
+[2025-08-23 11:06:58,872-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 11:06:58,872-DEBUG]-User in Barrow Book page
+[2025-08-23 11:08:52,224-INFO]-Welcome to the Library Management System
+[2025-08-23 11:08:54,883-DEBUG]-User in login page
+[2025-08-23 11:08:54,884-INFO]-User successfully logined
+[2025-08-23 11:08:56,249-DEBUG]-User in login page
+[2025-08-23 11:08:56,249-INFO]-User successfully logined
+[2025-08-23 11:09:07,741-DEBUG]-User in login page
+[2025-08-23 11:09:07,741-INFO]-User successfully logined
+[2025-08-23 12:08:36,974-INFO]-Welcome to the Library Management System
+[2025-08-23 12:08:40,961-DEBUG]-User in login page
+[2025-08-23 12:08:40,962-INFO]-User successfully logined
+[2025-08-23 12:08:43,805-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:08:43,805-DEBUG]-User in viewBook page
+[2025-08-23 12:08:43,805-INFO]-Users view  books are available in Library 
+[2025-08-23 12:08:43,806-DEBUG]-User in login page
+[2025-08-23 12:08:43,806-INFO]-User successfully logined
+[2025-08-23 12:09:24,739-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:09:24,739-DEBUG]-User in Barrow Book page
+[2025-08-23 12:13:16,556-INFO]-Welcome to the Library Management System
+[2025-08-23 12:13:20,149-DEBUG]-User in login page
+[2025-08-23 12:13:20,149-INFO]-User successfully logined
+[2025-08-23 12:13:29,659-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:13:29,659-DEBUG]-User in viewBook page
+[2025-08-23 12:13:29,659-INFO]-Users view  books are available in Library 
+[2025-08-23 12:13:29,660-DEBUG]-User in login page
+[2025-08-23 12:13:29,661-INFO]-User successfully logined
+[2025-08-23 12:13:33,843-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:13:33,843-DEBUG]-User in Barrow Book page
+[2025-08-23 12:13:42,513-WARNING]-The book is not available
+[2025-08-23 12:13:42,514-WARNING]-The book is not available
+[2025-08-23 12:13:42,514-WARNING]-The book is not available
+[2025-08-23 12:13:42,514-DEBUG]-User in login page
+[2025-08-23 12:13:42,514-INFO]-User successfully logined
+[2025-08-23 12:16:33,915-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:16:33,916-INFO]-User in exit page
+[2025-08-23 12:16:43,379-INFO]-Welcome to the Library Management System
+[2025-08-23 12:16:47,099-DEBUG]-User in login page
+[2025-08-23 12:16:47,100-INFO]-User successfully logined
+[2025-08-23 12:16:52,198-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:16:52,199-DEBUG]-User in Barrow Book page
+[2025-08-23 12:16:59,245-WARNING]-The book is not available
+[2025-08-23 12:16:59,246-WARNING]-The book is not available
+[2025-08-23 12:16:59,247-WARNING]-The book is not available
+[2025-08-23 12:16:59,247-DEBUG]-User in login page
+[2025-08-23 12:16:59,247-INFO]-User successfully logined
+[2025-08-23 12:19:57,655-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:19:57,655-INFO]-User in exit page
+[2025-08-23 12:20:00,539-INFO]-Welcome to the Library Management System
+[2025-08-23 12:20:04,147-DEBUG]-User in login page
+[2025-08-23 12:20:04,148-INFO]-User successfully logined
+[2025-08-23 12:20:06,152-INFO]-Please select operation {operation[choice-1]}
+[2025-08-23 12:20:06,153-DEBUG]-User in Barrow Book page
+[2025-08-24 19:14:48,705-INFO]-Welcome to the Library Management System
+[2025-08-24 19:14:53,203-DEBUG]-User in login page
+[2025-08-24 19:14:53,203-INFO]-User successfully logined
+[2025-08-24 19:14:55,503-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:14:55,503-DEBUG]-User in viewBook page
+[2025-08-24 19:14:55,503-INFO]-Users view  books are available in Library 
+[2025-08-24 19:14:55,504-DEBUG]-User in login page
+[2025-08-24 19:14:55,504-INFO]-User successfully logined
+[2025-08-24 19:14:58,546-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:14:58,547-DEBUG]-User in Barrow Book page
+[2025-08-24 19:16:50,387-INFO]-Welcome to the Library Management System
+[2025-08-24 19:16:53,694-DEBUG]-User in login page
+[2025-08-24 19:16:53,694-INFO]-User successfully logined
+[2025-08-24 19:16:56,772-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:16:56,772-DEBUG]-User in Barrow Book page
+[2025-08-24 19:18:08,875-INFO]-Welcome to the Library Management System
+[2025-08-24 19:18:13,076-DEBUG]-User in login page
+[2025-08-24 19:18:13,076-INFO]-User successfully logined
+[2025-08-24 19:18:17,872-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:18:17,872-DEBUG]-User in Barrow Book page
+[2025-08-24 19:18:53,696-INFO]-Welcome to the Library Management System
+[2025-08-24 19:18:56,739-DEBUG]-User in login page
+[2025-08-24 19:18:56,739-INFO]-User successfully logined
+[2025-08-24 19:18:58,234-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:18:58,234-DEBUG]-User in Barrow Book page
+[2025-08-24 19:19:06,193-INFO]-borrowed Python Basics book successfully
+[2025-08-24 19:19:06,194-DEBUG]-User in login page
+[2025-08-24 19:19:06,194-INFO]-User successfully logined
+[2025-08-24 19:19:31,586-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:19:31,587-DEBUG]-User in Barrow Book page
+[2025-08-24 19:19:36,363-WARNING]-Book is not available
+[2025-08-24 19:19:36,363-DEBUG]-User in login page
+[2025-08-24 19:19:36,363-INFO]-User successfully logined
+[2025-08-24 19:34:10,708-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 19:34:10,709-INFO]-User in exit page
+[2025-08-24 21:21:33,533-INFO]-Welcome to the Library Management System
+[2025-08-24 21:21:38,224-DEBUG]-User in login page
+[2025-08-24 21:21:38,224-INFO]-User successfully logined
+[2025-08-24 21:22:41,142-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:22:41,142-DEBUG]-User in Barrow Book page
+[2025-08-24 21:25:49,451-INFO]-Welcome to the Library Management System
+[2025-08-24 21:25:52,425-DEBUG]-User in login page
+[2025-08-24 21:25:52,426-INFO]-User successfully logined
+[2025-08-24 21:25:54,496-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:25:54,496-DEBUG]-User in Barrow Book page
+[2025-08-24 21:26:00,234-WARNING]-Book is not available
+[2025-08-24 21:26:00,235-DEBUG]-User in login page
+[2025-08-24 21:26:00,235-INFO]-User successfully logined
+[2025-08-24 21:26:06,318-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:26:06,318-DEBUG]-User in Barrow Book page
+[2025-08-24 21:26:19,574-INFO]-Welcome to the Library Management System
+[2025-08-24 21:26:22,447-DEBUG]-User in login page
+[2025-08-24 21:26:22,448-INFO]-User successfully logined
+[2025-08-24 21:26:27,934-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:26:27,934-DEBUG]-User in login page
+[2025-08-24 21:26:27,934-INFO]-User successfully logined
+[2025-08-24 21:31:00,625-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:31:00,625-INFO]-User in exit page
+[2025-08-24 21:31:02,207-INFO]-Welcome to the Library Management System
+[2025-08-24 21:31:04,928-DEBUG]-User in login page
+[2025-08-24 21:31:04,928-INFO]-User successfully logined
+[2025-08-24 21:31:06,401-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:31:06,401-DEBUG]-User in Barrow Book page
+[2025-08-24 21:34:50,471-INFO]-Welcome to the Library Management System
+[2025-08-24 21:34:53,290-DEBUG]-User in login page
+[2025-08-24 21:34:53,290-INFO]-User successfully logined
+[2025-08-24 21:34:55,274-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:34:55,274-DEBUG]-User in Barrow Book page
+[2025-08-24 21:35:01,899-INFO]-borrowed Python Basics book successfully
+[2025-08-24 21:35:01,899-DEBUG]-User in login page
+[2025-08-24 21:35:01,900-INFO]-User successfully logined
+[2025-08-24 21:35:14,462-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:35:14,463-DEBUG]-User in login page
+[2025-08-24 21:35:14,463-INFO]-User successfully logined
+[2025-08-24 21:35:53,544-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:35:53,544-DEBUG]-User in login page
+[2025-08-24 21:35:53,544-INFO]-User successfully logined
+[2025-08-24 21:37:32,424-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:37:32,425-DEBUG]-User in Return book page
+[2025-08-24 21:38:56,742-WARNING]-You didn't borrow  Python Basics book
+[2025-08-24 21:38:56,742-DEBUG]-User in login page
+[2025-08-24 21:38:56,743-INFO]-User successfully logined
+[2025-08-24 21:39:09,422-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:39:09,423-INFO]-User in exit page
+[2025-08-24 21:39:26,354-INFO]-Welcome to the Library Management System
+[2025-08-24 21:39:33,493-DEBUG]-User in login page
+[2025-08-24 21:39:33,493-INFO]-User successfully logined
+[2025-08-24 21:39:35,474-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:39:35,474-DEBUG]-User in Return book page
+[2025-08-24 21:39:46,459-WARNING]-You didn't borrow  Python Basics book
+[2025-08-24 21:39:46,460-DEBUG]-User in login page
+[2025-08-24 21:39:46,460-INFO]-User successfully logined
+[2025-08-24 21:39:58,591-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:39:58,591-DEBUG]-User in viewBook page
+[2025-08-24 21:39:58,591-INFO]-Users view  books are available in Library 
+[2025-08-24 21:39:58,592-DEBUG]-User in login page
+[2025-08-24 21:39:58,592-INFO]-User successfully logined
+[2025-08-24 21:40:01,919-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:40:01,919-DEBUG]-User in Barrow Book page
+[2025-08-24 21:40:09,630-INFO]-borrowed Python Basics book successfully
+[2025-08-24 21:40:09,631-DEBUG]-User in login page
+[2025-08-24 21:40:09,631-INFO]-User successfully logined
+[2025-08-24 21:40:12,692-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:40:12,693-DEBUG]-User in Return book page
+[2025-08-24 21:40:19,413-WARNING]-You didn't borrow  Python Basics book
+[2025-08-24 21:40:19,415-DEBUG]-User in login page
+[2025-08-24 21:40:19,415-INFO]-User successfully logined
+[2025-08-24 21:40:56,359-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:40:56,359-INFO]-User in exit page
+[2025-08-24 21:41:01,178-INFO]-Welcome to the Library Management System
+[2025-08-24 21:41:05,454-DEBUG]-User in login page
+[2025-08-24 21:41:05,455-INFO]-User successfully logined
+[2025-08-24 21:41:13,021-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:41:13,021-DEBUG]-User in Barrow Book page
+[2025-08-24 21:41:19,549-INFO]-borrowed Python Basics book successfully
+[2025-08-24 21:41:19,553-DEBUG]-User in login page
+[2025-08-24 21:41:19,553-INFO]-User successfully logined
+[2025-08-24 21:41:25,007-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:41:25,008-DEBUG]-User in Return book page
+[2025-08-24 21:41:31,733-WARNING]-You didn't borrow  Python Basics book
+[2025-08-24 21:41:31,734-DEBUG]-User in login page
+[2025-08-24 21:41:31,734-INFO]-User successfully logined
+[2025-08-24 21:42:33,065-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:42:33,065-INFO]-User in exit page
+[2025-08-24 21:42:35,371-INFO]-Welcome to the Library Management System
+[2025-08-24 21:42:38,904-DEBUG]-User in login page
+[2025-08-24 21:42:38,904-INFO]-User successfully logined
+[2025-08-24 21:42:40,656-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:42:40,656-DEBUG]-User in Barrow Book page
+[2025-08-24 21:42:45,804-INFO]-borrowed Python Basics book successfully
+[2025-08-24 21:42:45,805-DEBUG]-User in login page
+[2025-08-24 21:42:45,805-INFO]-User successfully logined
+[2025-08-24 21:42:48,793-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:42:48,793-DEBUG]-User in Return book page
+[2025-08-24 21:42:54,499-WARNING]-You didn't borrow  Python Basics book
+[2025-08-24 21:42:54,500-DEBUG]-User in login page
+[2025-08-24 21:42:54,500-INFO]-User successfully logined
+[2025-08-24 21:46:20,024-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:46:20,025-INFO]-User in exit page
+[2025-08-24 21:46:27,331-INFO]-Welcome to the Library Management System
+[2025-08-24 21:46:30,366-DEBUG]-User in login page
+[2025-08-24 21:46:30,367-INFO]-User successfully logined
+[2025-08-24 21:46:33,128-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:46:33,128-DEBUG]-User in viewBook page
+[2025-08-24 21:46:33,128-INFO]-Users view  books are available in Library 
+[2025-08-24 21:46:33,129-DEBUG]-User in login page
+[2025-08-24 21:46:33,129-INFO]-User successfully logined
+[2025-08-24 21:46:34,991-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:46:34,991-DEBUG]-User in Barrow Book page
+[2025-08-24 21:46:40,932-INFO]-borrowed Python Basics book successfully
+[2025-08-24 21:46:40,933-DEBUG]-User in login page
+[2025-08-24 21:46:40,933-INFO]-User successfully logined
+[2025-08-24 21:46:45,822-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:46:45,822-DEBUG]-User in Return book page
+[2025-08-24 21:46:51,884-WARNING]-You didn't borrow  Python Basics book
+[2025-08-24 21:46:51,885-DEBUG]-User in login page
+[2025-08-24 21:46:51,886-INFO]-User successfully logined
+[2025-08-24 21:53:30,144-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:53:30,144-INFO]-User in exit page
+[2025-08-24 21:53:32,927-INFO]-Welcome to the Library Management System
+[2025-08-24 21:53:35,790-DEBUG]-User in login page
+[2025-08-24 21:53:35,791-INFO]-User successfully logined
+[2025-08-24 21:53:37,207-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:53:37,207-DEBUG]-User in viewBook page
+[2025-08-24 21:53:37,207-INFO]-Users view  books are available in Library 
+[2025-08-24 21:53:37,208-DEBUG]-User in login page
+[2025-08-24 21:53:37,208-INFO]-User successfully logined
+[2025-08-24 21:53:40,467-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:53:40,468-DEBUG]-User in Barrow Book page
+[2025-08-24 21:53:46,240-INFO]-borrowed Python Basics book successfully
+[2025-08-24 21:53:46,240-DEBUG]-User in login page
+[2025-08-24 21:53:46,240-INFO]-User successfully logined
+[2025-08-24 21:53:50,317-INFO]-Please select operation {operation[choice-1]}
+[2025-08-24 21:53:50,317-DEBUG]-User in Return book page
+[2025-08-24 21:53:56,701-INFO]-Python Basics Book returned successfully
+[2025-08-24 21:53:56,703-DEBUG]-User in login page
+[2025-08-24 21:53:56,703-INFO]-User successfully logined
+[2025-08-25 10:05:06,825-INFO]-Welcome to the Library Management System
+[2025-08-25 10:05:09,899-DEBUG]-User in login page
+[2025-08-25 10:05:09,899-INFO]-User successfully logined
+[2025-08-25 10:05:11,590-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:05:11,590-INFO]-User in viewBook page
+[2025-08-25 10:05:11,590-INFO]-Users view  books are available in Library 
+[2025-08-25 10:05:11,591-DEBUG]-User in login page
+[2025-08-25 10:05:11,592-INFO]-User successfully logined
+[2025-08-25 10:05:13,559-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:05:13,559-INFO]-User in Barrow Book page
+[2025-08-25 10:05:21,052-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:05:21,052-DEBUG]-User in login page
+[2025-08-25 10:05:21,053-INFO]-User successfully logined
+[2025-08-25 10:05:24,638-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:05:24,638-INFO]-User in Return book page
+[2025-08-25 10:05:30,467-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:05:30,467-DEBUG]-User in login page
+[2025-08-25 10:05:30,467-INFO]-User successfully logined
+[2025-08-25 10:05:35,430-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:05:35,430-INFO]-User in view book history page
+[2025-08-25 10:05:35,430-WARNING]-User not found
+[2025-08-25 10:05:35,430-DEBUG]-User in login page
+[2025-08-25 10:05:35,431-INFO]-User successfully logined
+[2025-08-25 10:08:34,512-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:08:34,512-INFO]-User in exit page
+[2025-08-25 10:09:31,915-INFO]-Welcome to the Library Management System
+[2025-08-25 10:09:35,072-DEBUG]-User in login page
+[2025-08-25 10:09:35,072-INFO]-User successfully logined
+[2025-08-25 10:09:38,039-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:09:38,039-INFO]-User in viewBook page
+[2025-08-25 10:09:38,039-INFO]-Users view  books are available in Library 
+[2025-08-25 10:09:38,040-DEBUG]-User in login page
+[2025-08-25 10:09:38,040-INFO]-User successfully logined
+[2025-08-25 10:09:39,736-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:09:39,736-INFO]-User in Barrow Book page
+[2025-08-25 10:09:49,555-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:09:49,556-DEBUG]-User in login page
+[2025-08-25 10:09:49,556-INFO]-User successfully logined
+[2025-08-25 10:09:52,764-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:09:52,764-INFO]-User in Return book page
+[2025-08-25 10:09:59,193-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:09:59,195-DEBUG]-User in login page
+[2025-08-25 10:09:59,195-INFO]-User successfully logined
+[2025-08-25 10:10:04,933-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:10:04,933-INFO]-User in view book history page
+[2025-08-25 10:10:04,933-WARNING]-User not found
+[2025-08-25 10:10:04,934-DEBUG]-User in login page
+[2025-08-25 10:10:04,934-INFO]-User successfully logined
+[2025-08-25 10:10:10,906-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:10:10,907-INFO]-User in exit page
+[2025-08-25 10:13:43,777-INFO]-Welcome to the Library Management System
+[2025-08-25 10:13:48,123-DEBUG]-User in login page
+[2025-08-25 10:13:48,123-INFO]-User successfully logined
+[2025-08-25 10:13:49,652-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:13:49,652-INFO]-User in viewBook page
+[2025-08-25 10:13:49,652-INFO]-Users view  books are available in Library 
+[2025-08-25 10:13:49,653-DEBUG]-User in login page
+[2025-08-25 10:13:49,653-INFO]-User successfully logined
+[2025-08-25 10:13:51,165-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:13:51,165-INFO]-User in Barrow Book page
+[2025-08-25 10:14:08,489-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:14:08,490-DEBUG]-User in login page
+[2025-08-25 10:14:08,490-INFO]-User successfully logined
+[2025-08-25 10:14:45,414-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:14:45,414-INFO]-User in Return book page
+[2025-08-25 10:14:56,709-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:14:56,710-DEBUG]-User in login page
+[2025-08-25 10:14:56,710-INFO]-User successfully logined
+[2025-08-25 10:15:15,086-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:15:15,086-INFO]-User in view book history page
+[2025-08-25 10:20:23,791-INFO]-Welcome to the Library Management System
+[2025-08-25 10:20:27,327-DEBUG]-User in login page
+[2025-08-25 10:20:27,327-INFO]-User successfully logined
+[2025-08-25 10:20:29,872-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:20:29,872-INFO]-User in viewBook page
+[2025-08-25 10:20:29,872-INFO]-Users view  books are available in Library 
+[2025-08-25 10:20:29,873-DEBUG]-User in login page
+[2025-08-25 10:20:29,873-INFO]-User successfully logined
+[2025-08-25 10:20:31,419-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:20:31,420-INFO]-User in Barrow Book page
+[2025-08-25 10:20:37,311-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:20:37,312-DEBUG]-User in login page
+[2025-08-25 10:20:37,312-INFO]-User successfully logined
+[2025-08-25 10:20:40,261-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:20:40,262-INFO]-User in Return book page
+[2025-08-25 10:20:45,646-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:20:45,647-DEBUG]-User in login page
+[2025-08-25 10:20:45,647-INFO]-User successfully logined
+[2025-08-25 10:20:47,885-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:20:47,886-INFO]-User in view book history page
+[2025-08-25 10:21:33,509-INFO]-Welcome to the Library Management System
+[2025-08-25 10:21:37,832-DEBUG]-User in login page
+[2025-08-25 10:21:37,833-INFO]-User successfully logined
+[2025-08-25 10:21:39,332-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:21:39,332-INFO]-User in viewBook page
+[2025-08-25 10:21:39,332-INFO]-Users view  books are available in Library 
+[2025-08-25 10:21:39,333-DEBUG]-User in login page
+[2025-08-25 10:21:39,333-INFO]-User successfully logined
+[2025-08-25 10:21:40,835-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:21:40,835-INFO]-User in Barrow Book page
+[2025-08-25 10:21:47,003-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:21:47,003-DEBUG]-User in login page
+[2025-08-25 10:21:47,004-INFO]-User successfully logined
+[2025-08-25 10:21:51,071-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:21:51,071-INFO]-User in Return book page
+[2025-08-25 10:21:59,966-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:21:59,967-DEBUG]-User in login page
+[2025-08-25 10:21:59,968-INFO]-User successfully logined
+[2025-08-25 10:22:07,645-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:22:07,645-INFO]-User in view book history page
+[2025-08-25 10:22:46,840-INFO]-Welcome to the Library Management System
+[2025-08-25 10:22:49,572-DEBUG]-User in login page
+[2025-08-25 10:22:49,573-WARNING]-Please check yout login credentials
+[2025-08-25 10:22:51,984-INFO]-Welcome to the Library Management System
+[2025-08-25 10:22:54,410-DEBUG]-User in login page
+[2025-08-25 10:22:54,410-INFO]-User successfully logined
+[2025-08-25 10:22:55,603-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:22:55,604-INFO]-User in viewBook page
+[2025-08-25 10:22:55,604-INFO]-Users view  books are available in Library 
+[2025-08-25 10:22:55,605-DEBUG]-User in login page
+[2025-08-25 10:22:55,605-INFO]-User successfully logined
+[2025-08-25 10:22:57,043-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:22:57,044-INFO]-User in Barrow Book page
+[2025-08-25 10:23:03,315-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:23:03,316-DEBUG]-User in login page
+[2025-08-25 10:23:03,316-INFO]-User successfully logined
+[2025-08-25 10:23:05,430-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:23:05,430-INFO]-User in Return book page
+[2025-08-25 10:23:11,686-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:23:11,686-DEBUG]-User in login page
+[2025-08-25 10:23:11,687-INFO]-User successfully logined
+[2025-08-25 10:23:13,899-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:23:13,899-INFO]-User in view book history page
+[2025-08-25 10:42:51,286-INFO]-Welcome to the Library Management System
+[2025-08-25 10:42:54,752-DEBUG]-User in login page
+[2025-08-25 10:42:54,752-INFO]-User successfully logined
+[2025-08-25 10:42:56,083-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:42:56,083-INFO]-User in viewBook page
+[2025-08-25 10:42:56,083-INFO]-Users view  books are available in Library 
+[2025-08-25 10:42:56,084-DEBUG]-User in login page
+[2025-08-25 10:42:56,084-INFO]-User successfully logined
+[2025-08-25 10:42:59,132-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:42:59,132-INFO]-User in Barrow Book page
+[2025-08-25 10:43:09,977-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:43:09,978-DEBUG]-User in login page
+[2025-08-25 10:43:09,979-INFO]-User successfully logined
+[2025-08-25 10:43:14,577-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:43:14,577-INFO]-User in Return book page
+[2025-08-25 10:43:23,559-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:43:23,559-DEBUG]-User in login page
+[2025-08-25 10:43:23,560-INFO]-User successfully logined
+[2025-08-25 10:43:27,125-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:43:27,126-INFO]-User in view book history page
+[2025-08-25 10:43:27,126-INFO]-Returned:{returned_books}
+[2025-08-25 10:43:27,126-DEBUG]-User in login page
+[2025-08-25 10:43:27,126-INFO]-User successfully logined
+[2025-08-25 10:43:45,197-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:43:45,197-INFO]-User in exit page
+[2025-08-25 10:43:47,365-INFO]-Welcome to the Library Management System
+[2025-08-25 10:43:51,810-DEBUG]-User in login page
+[2025-08-25 10:43:51,810-INFO]-User successfully logined
+[2025-08-25 10:43:59,509-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:43:59,509-INFO]-User in viewBook page
+[2025-08-25 10:43:59,509-INFO]-Users view  books are available in Library 
+[2025-08-25 10:43:59,510-DEBUG]-User in login page
+[2025-08-25 10:43:59,510-INFO]-User successfully logined
+[2025-08-25 10:44:08,426-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:44:08,426-INFO]-User in Barrow Book page
+[2025-08-25 10:44:13,458-INFO]-borrowed Python Basics book successfully
+[2025-08-25 10:44:13,459-DEBUG]-User in login page
+[2025-08-25 10:44:13,459-INFO]-User successfully logined
+[2025-08-25 10:44:16,930-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:44:16,930-INFO]-User in Return book page
+[2025-08-25 10:44:24,565-INFO]-Python Basics Book returned successfully
+[2025-08-25 10:44:24,566-DEBUG]-User in login page
+[2025-08-25 10:44:24,566-INFO]-User successfully logined
+[2025-08-25 10:44:27,473-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:44:27,473-INFO]-User in view book history page
+[2025-08-25 10:44:27,473-INFO]-Returned:['Python Basics']
+[2025-08-25 10:44:27,474-DEBUG]-User in login page
+[2025-08-25 10:44:27,474-INFO]-User successfully logined
+[2025-08-25 10:44:42,332-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:44:42,333-INFO]-User in exit page
+[2025-08-25 10:46:59,056-INFO]-Welcome to the Library Management System
+[2025-08-25 10:47:14,286-DEBUG]-User in login page
+[2025-08-25 10:47:14,286-INFO]-User successfully logined
+[2025-08-25 10:47:18,508-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:47:18,508-INFO]-User in viewBook page
+[2025-08-25 10:47:18,508-INFO]-Users view  books are available in Library 
+[2025-08-25 10:47:18,509-DEBUG]-User in login page
+[2025-08-25 10:47:18,510-INFO]-User successfully logined
+[2025-08-25 10:47:24,924-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:47:24,924-INFO]-User in Barrow Book page
+[2025-08-25 10:47:34,577-WARNING]-Book is not available
+[2025-08-25 10:47:34,577-DEBUG]-User in login page
+[2025-08-25 10:47:34,578-INFO]-User successfully logined
+[2025-08-25 10:48:16,715-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:48:16,715-INFO]-User in exit page
+[2025-08-25 10:48:19,025-INFO]-Welcome to the Library Management System
+[2025-08-25 10:48:24,821-DEBUG]-User in login page
+[2025-08-25 10:48:24,821-INFO]-User successfully logined
+[2025-08-25 10:48:26,206-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:48:26,206-INFO]-User in viewBook page
+[2025-08-25 10:48:26,206-INFO]-Users view  books are available in Library 
+[2025-08-25 10:48:26,207-DEBUG]-User in login page
+[2025-08-25 10:48:26,207-INFO]-User successfully logined
+[2025-08-25 10:48:31,002-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:48:31,002-INFO]-User in Barrow Book page
+[2025-08-25 10:48:37,181-INFO]-borrowed Data Science book successfully
+[2025-08-25 10:48:37,182-DEBUG]-User in login page
+[2025-08-25 10:48:37,182-INFO]-User successfully logined
+[2025-08-25 10:48:44,150-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:48:44,150-INFO]-User in view book history page
+[2025-08-25 10:48:44,150-INFO]-Borrowed:['Data Science']
+[2025-08-25 10:48:44,150-DEBUG]-User in login page
+[2025-08-25 10:48:44,150-INFO]-User successfully logined
+[2025-08-25 10:48:48,629-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:48:48,629-INFO]-User in Return book page
+[2025-08-25 10:48:54,825-INFO]-Data Science Book returned successfully
+[2025-08-25 10:48:54,825-DEBUG]-User in login page
+[2025-08-25 10:48:54,826-INFO]-User successfully logined
+[2025-08-25 10:49:00,441-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:49:00,441-INFO]-User in view book history page
+[2025-08-25 10:49:00,442-INFO]-Returned:['Data Science']
+[2025-08-25 10:49:00,442-DEBUG]-User in login page
+[2025-08-25 10:49:00,442-INFO]-User successfully logined
+[2025-08-25 10:49:05,946-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:49:05,946-INFO]-User in Return book page
+[2025-08-25 10:49:13,983-WARNING]-You didn't borrow  Data Science book
+[2025-08-25 10:49:13,983-DEBUG]-User in login page
+[2025-08-25 10:49:13,984-INFO]-User successfully logined
+[2025-08-25 10:49:33,862-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:49:33,862-INFO]-User in exit page
+[2025-08-25 10:51:06,926-INFO]-Welcome to the Library Management System
+[2025-08-25 10:51:10,448-DEBUG]-User in login page
+[2025-08-25 10:51:10,448-INFO]-User successfully logined
+[2025-08-25 10:51:13,185-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:51:13,185-INFO]-User in viewBook page
+[2025-08-25 10:51:13,185-INFO]-Users view  books are available in Library 
+[2025-08-25 10:51:13,186-DEBUG]-User in login page
+[2025-08-25 10:51:13,186-INFO]-User successfully logined
+[2025-08-25 10:51:17,925-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:51:17,926-INFO]-User in Barrow Book page
+[2025-08-25 10:51:26,325-INFO]-borrowed Machine Learning book successfully
+[2025-08-25 10:51:26,325-DEBUG]-User in login page
+[2025-08-25 10:51:26,325-INFO]-User successfully logined
+[2025-08-25 10:51:32,521-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:51:32,521-INFO]-User in view book history page
+[2025-08-25 10:51:32,521-INFO]-Borrowed:['Machine Learning']
+[2025-08-25 10:51:32,521-DEBUG]-User in login page
+[2025-08-25 10:51:32,521-INFO]-User successfully logined
+[2025-08-25 10:51:36,777-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:51:36,777-INFO]-User in Return book page
+[2025-08-25 10:51:44,258-INFO]-Machine Learning Book returned successfully
+[2025-08-25 10:51:44,259-DEBUG]-User in login page
+[2025-08-25 10:51:44,259-INFO]-User successfully logined
+[2025-08-25 10:51:47,676-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:51:47,677-INFO]-User in view book history page
+[2025-08-25 10:51:47,677-INFO]-Returned:['Machine Learning']
+[2025-08-25 10:51:47,677-DEBUG]-User in login page
+[2025-08-25 10:51:47,677-INFO]-User successfully logined
+[2025-08-25 10:51:51,862-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:51:51,863-INFO]-User in exit page
+[2025-08-25 10:52:50,054-INFO]-Welcome to the Library Management System
+[2025-08-25 10:52:53,350-DEBUG]-User in login page
+[2025-08-25 10:52:53,350-INFO]-User successfully logined
+[2025-08-25 10:52:54,983-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 10:52:54,983-INFO]-User in viewBook page
+[2025-08-25 10:52:54,983-INFO]-Users view  books are available in Library 
+[2025-08-25 10:52:54,983-DEBUG]-User in login page
+[2025-08-25 10:52:54,983-INFO]-User successfully logined
+[2025-08-25 16:08:15,443-INFO]-Welcome to the Library Management System
+[2025-08-25 16:08:32,626-DEBUG]-User in login page
+[2025-08-25 16:08:32,626-INFO]-User successfully logined
+[2025-08-25 16:08:35,031-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:08:35,031-INFO]-User in viewBook page
+[2025-08-25 16:08:35,031-INFO]-Users view  books are available in Library 
+[2025-08-25 16:08:35,031-DEBUG]-User in login page
+[2025-08-25 16:08:35,032-INFO]-User successfully logined
+[2025-08-25 16:15:49,869-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:15:49,869-INFO]-User in exit page
+[2025-08-25 16:15:52,005-INFO]-Welcome to the Library Management System
+[2025-08-25 16:15:55,808-DEBUG]-User in login page
+[2025-08-25 16:15:55,809-INFO]-User successfully logined
+[2025-08-25 16:15:57,301-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:15:57,301-INFO]-User in viewBook page
+[2025-08-25 16:15:57,301-INFO]-Users view  books are available in Library 
+[2025-08-25 16:16:40,214-INFO]-Welcome to the Library Management System
+[2025-08-25 16:16:43,187-DEBUG]-User in login page
+[2025-08-25 16:16:43,187-INFO]-User successfully logined
+[2025-08-25 16:16:44,598-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:16:44,598-INFO]-User in viewBook page
+[2025-08-25 16:16:44,598-INFO]-Users view  books are available in Library 
+[2025-08-25 16:22:51,147-INFO]-Welcome to the Library Management System
+[2025-08-25 16:22:54,300-DEBUG]-User in login page
+[2025-08-25 16:22:54,301-INFO]-User successfully logined
+[2025-08-25 16:22:55,539-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:22:55,539-INFO]-User in viewBook page
+[2025-08-25 16:22:55,539-INFO]-Users view  books are available in Library 
+[2025-08-25 16:25:10,927-INFO]-Welcome to the Library Management System
+[2025-08-25 16:25:14,229-DEBUG]-User in login page
+[2025-08-25 16:25:14,230-INFO]-User successfully logined
+[2025-08-25 16:25:15,552-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:25:15,552-INFO]-User in viewBook page
+[2025-08-25 16:25:15,552-INFO]-Users view  books are available in Library 
+ {101: {'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, 102: {'title': 'Data Science', 'author': 'Jane Smith', 'copies': 3}, 103: {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}} 
+[2025-08-25 16:25:15,553-DEBUG]-User in login page
+[2025-08-25 16:25:15,553-INFO]-User successfully logined
+[2025-08-25 16:25:42,321-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:25:42,321-INFO]-User in viewBook page
+[2025-08-25 16:25:42,321-INFO]-Users view  books are available in Library 
+ {101: {'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, 102: {'title': 'Data Science', 'author': 'Jane Smith', 'copies': 3}, 103: {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}} 
+[2025-08-25 16:25:42,322-DEBUG]-User in login page
+[2025-08-25 16:25:42,322-INFO]-User successfully logined
+[2025-08-25 16:25:44,053-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:25:44,054-INFO]-User in exit page
+[2025-08-25 16:25:48,906-INFO]-Welcome to the Library Management System
+[2025-08-25 16:25:51,949-DEBUG]-User in login page
+[2025-08-25 16:25:51,949-INFO]-User successfully logined
+[2025-08-25 16:25:53,023-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:25:53,023-INFO]-User in viewBook page
+[2025-08-25 16:25:53,024-INFO]-Users view  books are available in Library 
+ {101: {'title': 'Python Basics', 'author': 'John Doe', 'copies': 5}, 102: {'title': 'Data Science', 'author': 'Jane Smith', 'copies': 3}, 103: {'title': 'Machine Learning', 'author': 'Andrew Ng', 'copies': 2}} 
+
+[2025-08-25 16:25:53,024-DEBUG]-User in login page
+[2025-08-25 16:25:53,024-INFO]-User successfully logined
+[2025-08-25 16:27:55,518-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:27:55,518-INFO]-User in exit page
+[2025-08-25 16:27:57,599-INFO]-Welcome to the Library Management System
+[2025-08-25 16:28:01,577-DEBUG]-User in login page
+[2025-08-25 16:28:01,578-INFO]-User successfully logined
+[2025-08-25 16:28:03,085-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:28:03,086-INFO]-User in viewBook page
+[2025-08-25 16:28:03,086-INFO]-Users view  books are available in Library 
+[2025-08-25 16:28:03,086-DEBUG]-User in login page
+[2025-08-25 16:28:03,086-INFO]-User successfully logined
+[2025-08-25 16:28:24,068-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:28:24,068-INFO]-User in Barrow Book page
+[2025-08-25 16:28:29,905-INFO]-borrowed Python Basics book successfully
+[2025-08-25 16:28:29,906-DEBUG]-User in login page
+[2025-08-25 16:28:29,906-INFO]-User successfully logined
+[2025-08-25 16:28:33,714-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:28:33,714-INFO]-User in view book history page
+[2025-08-25 16:28:33,714-INFO]-Borrowed:['Python Basics']
+[2025-08-25 16:28:33,715-DEBUG]-User in login page
+[2025-08-25 16:28:33,715-INFO]-User successfully logined
+[2025-08-25 16:28:38,247-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:28:38,247-INFO]-User in Return book page
+[2025-08-25 16:28:44,206-INFO]-Python Basics Book returned successfully
+[2025-08-25 16:28:44,206-DEBUG]-User in login page
+[2025-08-25 16:28:44,207-INFO]-User successfully logined
+[2025-08-25 16:28:47,961-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:28:47,961-INFO]-User in exit page
+[2025-08-25 16:28:53,778-INFO]-Welcome to the Library Management System
+[2025-08-25 16:29:01,435-DEBUG]-User in login page
+[2025-08-25 16:29:01,435-INFO]-User successfully logined
+[2025-08-25 16:29:04,825-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:29:04,825-INFO]-User in viewBook page
+[2025-08-25 16:29:04,825-INFO]-Users view  books are available in Library 
+[2025-08-25 16:29:04,826-DEBUG]-User in login page
+[2025-08-25 16:29:04,826-INFO]-User successfully logined
+[2025-08-25 16:29:08,639-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:29:08,639-INFO]-User in Barrow Book page
+[2025-08-25 16:29:16,299-INFO]-borrowed Machine Learning book successfully
+[2025-08-25 16:29:16,299-DEBUG]-User in login page
+[2025-08-25 16:29:16,300-INFO]-User successfully logined
+[2025-08-25 16:29:19,070-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:29:19,071-INFO]-User in view book history page
+[2025-08-25 16:29:19,071-INFO]-Borrowed:['Machine Learning']
+[2025-08-25 16:29:19,071-DEBUG]-User in login page
+[2025-08-25 16:29:19,071-INFO]-User successfully logined
+[2025-08-25 16:29:32,709-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:29:32,709-INFO]-User in Return book page
+[2025-08-25 16:29:40,519-INFO]-Machine Learning Book returned successfully
+[2025-08-25 16:29:40,520-DEBUG]-User in login page
+[2025-08-25 16:29:40,520-INFO]-User successfully logined
+[2025-08-25 16:29:46,141-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:29:46,142-INFO]-User in view book history page
+[2025-08-25 16:29:46,142-INFO]-Returned:['Machine Learning']
+[2025-08-25 16:29:46,142-DEBUG]-User in login page
+[2025-08-25 16:29:46,142-INFO]-User successfully logined
+[2025-08-25 16:29:50,793-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:29:50,794-INFO]-User in exit page
+[2025-08-25 16:31:32,803-INFO]-Welcome to the Library Management System
+[2025-08-25 16:31:37,350-DEBUG]-User in login page
+[2025-08-25 16:31:37,350-INFO]-User successfully logined
+[2025-08-25 16:31:39,066-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:31:39,066-INFO]-User in viewBook page
+[2025-08-25 16:31:39,066-INFO]-Users view  books are available in Library 
+[2025-08-25 16:31:39,067-DEBUG]-User in login page
+[2025-08-25 16:31:39,067-INFO]-User successfully logined
+[2025-08-25 16:31:45,117-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:31:45,117-INFO]-User in Barrow Book page
+[2025-08-25 16:31:52,803-INFO]-borrowed Machine Learning book successfully
+[2025-08-25 16:31:52,804-DEBUG]-User in login page
+[2025-08-25 16:31:52,804-INFO]-User successfully logined
+[2025-08-25 16:31:54,419-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:31:54,420-INFO]-User in viewBook page
+[2025-08-25 16:31:54,420-INFO]-Users view  books are available in Library 
+[2025-08-25 16:31:54,421-DEBUG]-User in login page
+[2025-08-25 16:31:54,421-INFO]-User successfully logined
+[2025-08-25 16:34:27,245-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:34:27,246-INFO]-User in exit page
+[2025-08-25 16:34:28,765-INFO]-Welcome to the Library Management System
+[2025-08-25 16:34:32,664-DEBUG]-User in login page
+[2025-08-25 16:34:32,665-INFO]-User successfully logined
+[2025-08-25 16:34:33,823-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:34:33,823-INFO]-User in viewBook page
+[2025-08-25 16:34:33,824-INFO]-Users view  books are available in Library 
+[2025-08-25 16:34:33,824-DEBUG]-User in login page
+[2025-08-25 16:34:33,824-INFO]-User successfully logined
+[2025-08-25 16:34:47,450-INFO]-Please select operation {operation[choice-1]}
+[2025-08-25 16:34:47,450-DEBUG]-User in login page
+[2025-08-25 16:34:47,451-INFO]-User successfully logined
